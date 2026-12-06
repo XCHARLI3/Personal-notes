@@ -33,8 +33,17 @@ jobs:
           cp "Fundamentals of Electromagnetism/assets/javascripts/katex.js" build/green-functions-docs/assets/javascripts/katex.js
       - name: Build the Green functions website
         run: mkdocs build --strict --config-file mkdocs-green-functions.yml
-      - name: Verify both independent websites
+      - name: Build the directional derivatives website
         run: |
+          mkdir -p build/higher-directional-derivatives-docs/assets/javascripts
+          cp "Higher Directional Derivatives as Homogeneous Polynomials/index.md" build/higher-directional-derivatives-docs/index.md
+          cp "Fundamentals of Electromagnetism/assets/javascripts/katex.js" build/higher-directional-derivatives-docs/assets/javascripts/katex.js
+          mkdocs build --strict --config-file mkdocs-higher-directional-derivatives.yml
+      - name: Verify the independent websites
+        run: |
+          test -f site/higher-directional-derivatives/index.html
+          test -f site/higher-directional-derivatives/search/search_index.json
+          test -f site/higher-directional-derivatives/assets/javascripts/katex.js
           test -f site/index.html
           test -f site/search/search_index.json
           test -f site/green-functions/index.html

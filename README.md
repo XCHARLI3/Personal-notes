@@ -4,6 +4,10 @@ A collection of physics and mathematical-methods notes focused on physical intui
 
 ## 📖 Online Materials
 
+### [Higher Directional Derivatives as Homogeneous Polynomials](https://xcharli3.github.io/Physics-notes/higher-directional-derivatives/)
+
+**[Read the note online](https://xcharli3.github.io/Physics-notes/higher-directional-derivatives/)**
+
 ### [Fundamentals of Electromagnetism](https://xcharli3.github.io/Physics-notes/)
 
 **[Read the note online](https://xcharli3.github.io/Physics-notes/)** 
@@ -16,4 +20,4 @@ A collection of physics and mathematical-methods notes focused on physical intui
 
 Anyone can read the website in a browser. No GitHub account or Markdown download is needed.
 
-Each link opens an independent website, with its own navigation and search. Both websites are built automatically from the Markdown files using MkDocs and published through GitHub Pages. The original notes remain editable in the repository.
+Each link opens an independent website, with its own navigation and search. All three websites are built automatically from the Markdown files using MkDocs and published through GitHub Pages. The original notes remain editable in the repository.
