@@ -4,7 +4,7 @@
 
 A personal collection of physics notes, organised around physical intuition, coherent reasoning, and the steps sometimes omitted from textbook derivations. This is a study guide, not a replacement for textbooks.
 
-## [📖 Read the online textbook](https://xcharli3.github.io/Physics-notes/)
+## [📖 Read the online textbook](https://xcharli3.github.io/Personal-notes/)
 
 The website provides chapter navigation, search, mathematical formula rendering, and figures. The Markdown files below are the editable source chapters.
 
@@ -32,4 +32,4 @@ The **[full introduction and reference material](index.md)** includes the editor
 - [Original figures](figures/) — diagrams included in the chapters.
 - [Scripts](tools/) — tools used to generate figures and check the notes.
 
-For reading, use the [online textbook](https://xcharli3.github.io/Physics-notes/). For source material or revisions, open the chapters above.
+For reading, use the [online textbook](https://xcharli3.github.io/Personal-notes/). For source material or revisions, open the chapters above.

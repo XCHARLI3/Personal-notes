@@ -1,6 +1,6 @@
 INHERIT: mkdocs-green-functions.yml
 site_name: Higher Directional Derivatives as Homogeneous Polynomials
 site_description: Directional derivatives, mixed partial derivatives and an application to Rodrigues’ formula
-site_url: https://xcharli3.github.io/Physics-notes/higher-directional-derivatives/
+site_url: https://xcharli3.github.io/Personal-notes/higher-directional-derivatives/
 docs_dir: build/higher-directional-derivatives-docs
 site_dir: site/higher-directional-derivatives

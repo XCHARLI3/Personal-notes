@@ -1,8 +1,8 @@
 site_name: Fundamentals of Electromagnetism
 site_description: Physics notes from electric charge to Maxwell's equations
-site_url: https://xcharli3.github.io/Physics-notes/
-repo_url: https://github.com/XCHARLI3/Physics-notes
-repo_name: XCHARLI3/Physics-notes
+site_url: https://xcharli3.github.io/Personal-notes/
+repo_url: https://github.com/XCHARLI3/Personal-notes
+repo_name: XCHARLI3/Personal-notes
 docs_dir: "Fundamentals of Electromagnetism"
 # Keep README for GitHub while index.md is the MkDocs homepage.
 exclude_docs: |

@@ -1,8 +1,8 @@
 site_name: "Green functions: Harmonic Oscillator to Convolution"
 site_description: From the unit impulse response to convolution and Green's functions
-site_url: https://xcharli3.github.io/Physics-notes/green-functions/
-repo_url: https://github.com/XCHARLI3/Physics-notes
-repo_name: XCHARLI3/Physics-notes
+site_url: https://xcharli3.github.io/Personal-notes/green-functions/
+repo_url: https://github.com/XCHARLI3/Personal-notes
+repo_name: XCHARLI3/Personal-notes
 docs_dir: build/green-functions-docs
 site_dir: site/green-functions
 use_directory_urls: true
