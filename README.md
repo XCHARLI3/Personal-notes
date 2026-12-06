@@ -1,4 +1,4 @@
-# Physics Notes
+# Personal Notes
 
 A collection of physics and mathematical-methods notes focused on physical intuition, coherent reasoning and the ideas behind equations.
 
