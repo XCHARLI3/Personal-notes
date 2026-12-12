@@ -39,8 +39,17 @@ jobs:
           cp "Higher Directional Derivatives as Homogeneous Polynomials/index.md" build/higher-directional-derivatives-docs/index.md
           cp "Fundamentals of Electromagnetism/assets/javascripts/katex.js" build/higher-directional-derivatives-docs/assets/javascripts/katex.js
           mkdocs build --strict --config-file mkdocs-higher-directional-derivatives.yml
+      - name: Build the wave equations website
+        run: |
+          mkdir -p build/wave-equations-docs/assets/javascripts
+          cp "Wave Equations - From Local Forces to Field Dynamics/index.md" build/wave-equations-docs/index.md
+          cp "Fundamentals of Electromagnetism/assets/javascripts/katex.js" build/wave-equations-docs/assets/javascripts/katex.js
+          mkdocs build --strict --config-file mkdocs-wave-equations.yml
       - name: Verify the independent websites
         run: |
+          test -f site/wave-equations/index.html
+          test -f site/wave-equations/search/search_index.json
+          test -f site/wave-equations/assets/javascripts/katex.js
           test -f site/higher-directional-derivatives/index.html
           test -f site/higher-directional-derivatives/search/search_index.json
           test -f site/higher-directional-derivatives/assets/javascripts/katex.js

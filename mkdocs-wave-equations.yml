@@ -1,0 +1,6 @@
+INHERIT: mkdocs-green-functions.yml
+site_name: "Wave Equations: From Local Forces to Field Dynamics"
+site_description: From infinitesimal force balance and multivariable Taylor expansion to classical and quantum waves
+site_url: https://xcharli3.github.io/Personal-notes/wave-equations/
+docs_dir: build/wave-equations-docs
+site_dir: site/wave-equations
